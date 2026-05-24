@@ -1,0 +1,16 @@
+shelf
+.idea/workspace.xml
+httpRequests
+queries
+dataSources
+dataSources.local.xml
+node_modules/
+.idea/
+.junie/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+.cypress-cache/
+cypress.env.json
+.env
+
