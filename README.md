@@ -1,4 +1,4 @@
-# 🧪 Meu Desafio de Automação com Cypress & BDD
+# 🧪 Desafio de Automação com Cypress & BDD
 
 Criei esse projeto para automatizar e testar os fluxos do site [Automation Exercise](https://automationexercise.com). A ideia aqui foi construir uma arquitetura limpa, inteligente e escalável usando o padrão **Page Objects**, cenários escritos em **Gherkin (BDD)** e dados totalmente dinâmicos para os testes não quebrarem.
 
