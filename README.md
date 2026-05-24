@@ -10,7 +10,7 @@ Criei esse projeto para automatizar e testar os fluxos do site [Automation Exerc
 
 ## 📐 Como o projeto foi estruturado?
 * **Features (`.feature`)**: Cenários de negócio descritos passo a passo em português.
-* **Step Definitions (`.steps.js`)**: Onde a mágica acontece. Usei uma estratégia híbrida: o teste cria o usuário direto via API (em milissegundos) e depois abre a tela só para fazer o login e as ações, economizando muito tempo.
+* **Step Definitions (`.steps.js`)**: Usei uma estratégia híbrida: o teste cria o usuário direto via API e depois abre a tela só para fazer o login e as ações.
 * **Page Objects (`.js`)**: Separei os seletores e as funções de cada tela em arquivos próprios. Foquei o máximo possível em usar atributos `data-qa`, que são muito mais estáveis.
 * **Services**: Onde estruturei os métodos de API usando o `cy.request()`.
 * **Utils (FakerData)**: Minha fábrica de dados que sorteia inclusive os países aceitos pelo site para evitar erros de validação.
